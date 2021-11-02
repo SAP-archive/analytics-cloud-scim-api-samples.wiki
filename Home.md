@@ -11,7 +11,7 @@ Major update to almost all sample collections:
 * New sample collection 665 - the 'AdminToolKit' which performs a full user scan and adds/removes users to/from teams based upon criteria set. If you used the previous 'early' version then you need to delete the sample datafiles as the syntax has changed.
 * New 'Scenarios' concept added which is basically a bunch of predefined sample data files that enable an end-to-end use-case.
 * Bug fixes for sample 665 - various bugs fixed
-* Documentation updated which required removing the steps for editing code due to SAML SSO, and adding Scenarios and other improvements
+* Documentation updated which required removing the steps for editing code due to fact the samples are now "SAML SSO" aware. Also added Scenarios and other improvements
 
 
 ## 7 October 2021
