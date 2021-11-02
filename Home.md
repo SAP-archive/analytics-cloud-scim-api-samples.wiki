@@ -3,6 +3,17 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 7 October 2021
+Changed file name for the example data file "Example data files/457/457 sample example 1.json"
+This file also had a number of minor corrections made to it.
+
+## 1 October 2021
+Version 0.5.2 for a new collection 665 AdminTookKit) published
+This is an 'early' version of the example without documentation
+
+## 2 September 2021
+Minor update to sample data file "201 sample example 1.csv"
+
 ## 27 August 2021
 Updated version 0.5.1 for sample script 102. This script no longer needs a file_JSON_teams entry in the data file, that it incorrectly needed beforehand.
 
