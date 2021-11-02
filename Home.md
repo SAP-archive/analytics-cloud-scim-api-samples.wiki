@@ -4,11 +4,11 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 # Change log
 
 ## 7 October 2021
-Changed file name for the example data file "Example data files/457/457 sample example 1.json"
+Changed file name for the example data file "Example data files/457/457 sample example 1.json". 
 This file also had a number of minor corrections made to it.
 
 ## 1 October 2021
-Version 0.5.2 for a new collection 665 AdminTookKit) published
+Version 0.5.2 for a new collection 665 AdminTookKit) published.
 This is an 'early' version of the example without documentation
 
 ## 2 September 2021
