@@ -3,6 +3,11 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 29 October 2021
+Major update to almost all sample collections:
+* Now 'SAML SSO' aware, meaning that no code changes are needed if you are using SAML SSO as the authentication method
+* New sample collections 409 and 429 added - these are to update the custom SAML mapping 'userName' for when using SAML SSO on 'custom' or 'email'.
+
 ## 7 October 2021
 Changed file name for the example data file "Example data files/457/457 sample example 1.json". 
 This file also had a number of minor corrections made to it.
