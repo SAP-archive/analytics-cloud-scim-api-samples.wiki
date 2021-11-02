@@ -7,6 +7,11 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 Major update to almost all sample collections:
 * Now 'SAML SSO' aware, meaning that no code changes are needed if you are using SAML SSO as the authentication method
 * New sample collections 409 and 429 added - these are to update the custom SAML mapping 'userName' for when using SAML SSO on 'custom' or 'email'.
+* New sample collection 654 which transfers users and roles from a team that can't be managed by the API to a team that can be managed by the API
+* New sample collection 665 - the 'AdminToolKit' which performs a full user scan and adds/removes users to/from teams based upon criteria set. If you used the previous 'early' version then you need to delete the sample datafiles as the syntax has changed.
+* New 'Scenarios' concept added which is basically a bunch of predefined sample data files that enable an end-to-end use-case.
+* Bug fixes for sample 665 - various bugs fixed
+
 
 ## 7 October 2021
 Changed file name for the example data file "Example data files/457/457 sample example 1.json". 
