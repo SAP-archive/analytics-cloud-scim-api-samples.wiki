@@ -3,6 +3,9 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 3 November 2021
+Update to collection 654. Bug fix: No longer need to run the collection twice when a new team needs to be created for the team to be updated.
+
 ## 29 October 2021
 Major update to almost all sample collections:
 * Now 'SAML SSO' aware, meaning that no code changes are needed if you are using SAML SSO as the authentication method
