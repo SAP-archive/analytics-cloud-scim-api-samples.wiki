@@ -3,6 +3,9 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 20 November 2021
+Update to collection 123 and 133. Bug fix: Teams membership did not update when user already existed.
+
 ## 3 November 2021
 Update to collection 654. Bug fix: No longer need to run the collection twice when a new team needs to be created for the team to be updated.
 
