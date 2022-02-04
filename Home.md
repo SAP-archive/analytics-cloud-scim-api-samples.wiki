@@ -3,6 +3,9 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 4 February 2022
+Corrected bug in scripts 903,933,953,983. Script failed when 'replace' was used for updating teams in the target when transporting users
+
 ## 20 November 2021
 Update to collection 123 and 133. Bug fix: Teams membership did not update when user already existed.
 
