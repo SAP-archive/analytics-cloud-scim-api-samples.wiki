@@ -3,6 +3,9 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 1 March 2022
+Added SAP Analytics Cloud Embedded Edition 'Extension': includes 1 environment, 18 new samples and example data files to match. Currently undocumented but this will change soon
+
 ## 4 February 2022
 Corrected bug in scripts 903,933,953,983. Script failed when 'replace' was used for updating teams in the target when transporting users
 
