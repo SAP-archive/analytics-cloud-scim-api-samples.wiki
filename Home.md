@@ -3,6 +3,9 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 2 March 2022
+Re-organised the folder structure. There is now a 'SCIM' folder containing the samples, environments and example data files. Change was needed to separate out the 'Embedded' samples from the SCIM samples
+
 ## 1 March 2022
 Added SAP Analytics Cloud Embedded Edition 'Extension': includes 1 environment, 18 new samples and example data files to match. Currently undocumented but this will change soon
 
