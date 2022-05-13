@@ -13,7 +13,7 @@ SCIM: Version 0.7 update published. For what's new see https://blogs.sap.com/202
 Export Data: First version of the Export Data Samples where added. These are version 0.7. For details see https://blogs.sap.com/2022/05/04/sap-analytics-cloud-export-data-api-sample-scripts/
 
 ## 6 April 2022
-Embedded Samples first published
+Embedded Samples first published with User Guide. This is version 0.7
 
 ## 2 March 2022
 Re-organised the folder structure. There is now a 'SCIM' folder containing the samples, environments and example data files. Change was needed to separate out the 'Embedded' samples from the SCIM samples
