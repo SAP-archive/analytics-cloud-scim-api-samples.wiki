@@ -9,7 +9,7 @@ SCIM: Version 0.7.1 update for a few of the samples. Bug fixed (typo error meant
 ## 14 May 2022
 SCIM: Version 0.7 update published. For what's new see https://blogs.sap.com/2022/05/12/sap-analytics-cloud-user-and-team-provisioning-scim-api-sample-scripts-update-v0.7-whats-new/
 
-##4 May 2022
+## 4 May 2022
 Export Data: First version of the Export Data Samples where added. These are version 0.7. For details see https://blogs.sap.com/2022/05/04/sap-analytics-cloud-export-data-api-sample-scripts/
 
 ## 6 April 2022
