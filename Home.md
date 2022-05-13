@@ -3,6 +3,15 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 15 May 2022
+SCIM: Version 0.7.1 update for a few of the samples. Bug fixed (typo error meant variable managerid was mistyped)
+
+## 14 May 2022
+SCIM: Version 0.7 update published. For what's new see https://blogs.sap.com/2022/05/12/sap-analytics-cloud-user-and-team-provisioning-scim-api-sample-scripts-update-v0.7-whats-new/
+
+## 6 April 2022
+Embedded Samples first published
+
 ## 2 March 2022
 Re-organised the folder structure. There is now a 'SCIM' folder containing the samples, environments and example data files. Change was needed to separate out the 'Embedded' samples from the SCIM samples
 
