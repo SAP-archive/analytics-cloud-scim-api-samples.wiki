@@ -5,6 +5,7 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 ## 15 May 2022
 SCIM: Version 0.7.1 update for a few of the samples. Bug fixed (typo error meant variable managerid was mistyped)
+
 Embedded: Script 711: Added default setting for STORY_PAGE_CACHE_WIDGET_LIMIT. Added SAC and DWC URLs in summary. Version 0.7.2
 
 ## 14 May 2022
