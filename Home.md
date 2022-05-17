@@ -3,6 +3,9 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 17 May 2022
+Embedded: Script 711: Fixed bug when SAMLSSO was set to default caused an error at end of printing system config to console
+
 ## 15 May 2022
 SCIM: Version 0.7.1 update for a few of the samples. Bug fixed (typo error meant variable managerid was mistyped)
 
