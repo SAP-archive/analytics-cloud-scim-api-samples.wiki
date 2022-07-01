@@ -3,6 +3,9 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 1 July 2022
+Embedded: Script 743 sample data file: updated to reflect change in parameter. userName is changing to username. This is in response to a defect in SAP Analytics Cloud effective from wave 2022.16. It means BASIC authentication will then work but the username must be username and not userName (as the current API expects it to be). SAP internal reference FPA45-8240
+
 ## 17 May 2022
 Embedded: Script 711: Fixed bug when SAMLSSO was set to default caused an error at end of printing system config to console. Version 0.7.3
 
