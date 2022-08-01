@@ -8,6 +8,8 @@ SCIM: Fixed 2 bugs in script 983 related to file_transport_primary_team_displayn
 
 SCIM: Fixed 2 bugs in script 983 related to error handling of updating the target team. This is now fixed.
 
+SCIM: new sample 601: This lists all teams in your SAP Analytics Cloud Service. Handy to the use other sample scripts such as 953, 983
+
 ## 4 July 2022
 Embedded: Script 743 updated: updated to reflect change in parameter. userName is changing to username. This is in response to a defect in SAP Analytics Cloud effective from wave 2022.16. It means BASIC authentication will then work but the username must be username and not userName (as the current API expects it to be). SAP internal reference FPA45-8240
 
