@@ -6,7 +6,7 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 ## 1 August 2022
 SCIM: Fixed 2 bugs in script 983 related to file_transport_primary_team_displayname and file_transport_primary_team_user_membership when set to true - the display name and team members where not updated in the target when other file parameters where false this is now fixed.
 
-SCIM: Fixed 2 bugs related to error handling of updating the target team. This is now fixed.
+SCIM: Fixed 2 bugs in script 983 related to error handling of updating the target team. This is now fixed.
 
 ## 4 July 2022
 Embedded: Script 743 updated: updated to reflect change in parameter. userName is changing to username. This is in response to a defect in SAP Analytics Cloud effective from wave 2022.16. It means BASIC authentication will then work but the username must be username and not userName (as the current API expects it to be). SAP internal reference FPA45-8240
