@@ -3,8 +3,7 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
-##1 August 2022
-
+## 1 August 2022
 SCIM: Fixed 2 bugs in script 983 related to file_transport_primary_team_displayname and file_transport_primary_team_user_membership when set to true - the display name and team members where not updated in the target when other file parameters where false this is now fixed.
 SCIM: Fixed 2 bugs related to error handling of updating the target team. This is now fixed.
 
