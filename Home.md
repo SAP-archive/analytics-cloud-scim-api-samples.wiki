@@ -3,6 +3,9 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 11 November 2022
+Embedded: Various minor updates including: new config setting "ignore team namespace" that simplified Scenario E01 leading to updates to the Sample 721-E-SCIM Express setup. Added automatic creation of Postman variables required by the SCIM API samples (thanks to updates to those samples). Added a few more default system configuration settings.  Added additional role to the Scenario E01 as the 'Admin' role didn't quite give everything, that's now resolved.
+
 ## 10 October 2022
 Embedded: Minor updates to sample data files (files now have the correct name and a minor update to the roles required for admin user)
 
