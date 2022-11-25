@@ -3,6 +3,9 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 25 November 2022
+Embedded: Added sample data file to add a new live connection to connect to DWC (officially unsupported connection, but it works!)
+
 ## 14 November 2022
 SCIM: Minor bug fix to SCIM sample 665 - the filter optimisation was enabled when it should not always had been. Happened when the action was invert, exclude and exclude all. This is now corrected.
 
