@@ -3,6 +3,10 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+
+## 18 January 2023
+Activities Log: First version published 0.8. This is a nodejs solution that downloads the activities log.
+
 ## 25 November 2022
 Embedded: Added sample data file to add a new live connection to connect to DWC (officially unsupported connection, but it works!)
 
