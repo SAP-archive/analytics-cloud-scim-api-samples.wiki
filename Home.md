@@ -3,6 +3,8 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## 1 February 2023
+Activities Log: Minor update to help manage http 500 response codes (these are very rare)
 
 ## 18 January 2023
 Activities Log: First version published 0.8. This is a nodejs solution that downloads the activities log.
