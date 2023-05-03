@@ -3,6 +3,10 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## ?? May 2023 (not yet published)
+SCIM: Sample 653 had a minor bug, if the target team did not exist, it created it, but then didn't update it. It meant you had to run the script twice. This has now been fixed.
+
+
 ## 1 February 2023
 Activities Log: Minor update to help manage http 500 response codes (these are very rare)
 
