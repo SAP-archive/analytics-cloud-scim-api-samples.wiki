@@ -5,9 +5,13 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 ## 3 November 2023
 SCIM: scripts are now renumbered so a '1' proceeds the previous number. 001 becomes 1001 as an example.
+
 SCIM: AdminToolKit now supports many more tests including things like last login, number of logins, personal folder content, and creator of public content. It means dormant users can now be selected with confidence enabling their optional deletion. Many new scenarios have been added to support dormant users.
+
 SCIM: 1601 and 2601 scripts added, these list all the teams to the postman console.
+
 SCIM: All scripts previously used the v1 API to create a team, now all scripts use v2 API to create a team which means teams are now created without a team folder.
+
 SCIM: Sample 1653 had a minor bug, if the target team did not exist, it created it, but then didn't update it. It meant you had to run the script twice. This has now been fixed.
 
 
