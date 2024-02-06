@@ -3,6 +3,10 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 # Change log
 
+## not yet released:
+SCIM: error handling for very rare events improved when re-submitting Team updates (PUT /Groups/TEAMID) for samples 1654, 2665, 1403, 1903, 1203, 1665, 1123, 1113, 1653, 1133, 1233, 1983, 1612, 1953, 1933, 1602, 1103, 1802, 2666. The improvement was to prevent chunk size changes if there had previously been an error, when in some rare cases, changing the chunk size would be not ideal as sub repeated requests can complete very quickly.
+
+
 ## 3 November 2023
 SCIM: scripts are now renumbered so a '1' proceeds the previous number. 001 becomes 1001 as an example.
 
