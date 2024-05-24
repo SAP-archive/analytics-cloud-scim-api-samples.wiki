@@ -5,8 +5,11 @@ Welcome to the analytics-cloud-scim-api-samples wiki!
 
 ## 24 May 2024
 SCIM: new samples:
+
 SCIM 2666 Migrate User ID (reads a data file with 2 columns - see sample data file). It creates a new user based off the old, copies roles/teams/manager assignment etc. as well as the e-mail and all other SCIM exposed properties to a new target user. It then deletes the old source user. Controls are possible to prevent source user deletion if the source user has personal and/or public content.
+
 SCIM 2667 Scan and repair (no data file needed). It scans and optionally repairs errors for your users. The scan checks for lots of different 'tests'. Ideal for identifying and resolving any user login issue, or some SCIM API provisioning issues related to the user definition, and also ideal to check your user definitions are correct before changing the Identity Provider used by SAP Analytics Cloud. This should be a 'go to' sample. Perfectly safe to use, it won't make any changes by default. 
+
 SCIM 2668 List System Owner. It prints to the console log the current system owner.
 The documentation update that describes these new samples and a blog will follow. 
 
