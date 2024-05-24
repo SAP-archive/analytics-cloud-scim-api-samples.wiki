@@ -11,6 +11,7 @@ SCIM 2666 Migrate User ID (reads a data file with 2 columns - see sample data fi
 SCIM 2667 Scan and repair (no data file needed). It scans and optionally repairs errors for your users. The scan checks for lots of different 'tests'. Ideal for identifying and resolving any user login issue, or some SCIM API provisioning issues related to the user definition, and also ideal to check your user definitions are correct before changing the Identity Provider used by SAP Analytics Cloud. This should be a 'go to' sample. Perfectly safe to use, it won't make any changes by default. 
 
 SCIM 2668 List System Owner. It prints to the console log the current system owner.
+
 The documentation update that describes these new samples and a blog will follow. 
 
 SCIM: error handling for very rare events improved when re-submitting Team updates (PUT /Groups/TEAMID) for samples 1654, 2665, 1403, 1903, 1203, 1665, 1123, 1113, 1653, 1133, 1233, 1983, 1612, 1953, 1933, 1602, 1103, 1802, 2666. The improvement was to prevent chunk size changes if there had previously been an error, when in some rare cases, changing the chunk size would be not ideal as sub repeated requests can complete very quickly.
